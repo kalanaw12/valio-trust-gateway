@@ -1,4 +1,13 @@
 # Valio Aimo Agent Gateway
+## demo video
+
+
+https://github.com/user-attachments/assets/e60024e8-24fc-4c8d-aa35-66c675e68867
+
+
+
+
+
 
 **A trusted way for autonomous purchasing agents to buy from Valio Aimo.**
 Agents can search, compare and order, but only within rules Valio and the
